@@ -1,0 +1,28 @@
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# VS files
+.vs/
+*.user
+*.suo
+*.cache
+*.docstates
+
+# NuGet
+**/packages/
+*.nupkg
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# IDE
+.idea/
+*.swp

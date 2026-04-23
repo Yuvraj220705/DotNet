@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="demoADN/demoADN.csproj" Id="1e7aec93-1045-4616-a27c-5250106a8b8b" />
+  <Project Path="Exp02_oop.cs/Exp02_oop.cs.csproj" Id="93a54b41-a5d3-4292-82fc-25ab95197b3e" />
+  <Project Path="SOLID.cs/SOLID.cs.csproj" Id="91b4db94-9fc9-4599-92a5-5469a34fb8ad" />
+  <Project Path="userinput/userinput.csproj" Id="ba3c532e-48b9-4501-b199-828b3d2b7994" />
+  <Project Path="variables/variables.csproj" Id="28ac8412-f137-42c4-a176-5e0876a19902" />
+</Solution>
